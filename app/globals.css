@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 222 42% 7%;
+  --foreground: 210 38% 96%;
+  --card: 222 33% 11%;
+  --card-foreground: 210 38% 96%;
+  --muted: 221 30% 15%;
+  --muted-foreground: 217 17% 68%;
+  --border: 216 30% 20%;
+  --input: 216 30% 20%;
+  --primary: 195 92% 58%;
+  --primary-foreground: 222 42% 7%;
+  --accent: 263 78% 68%;
+  --accent-foreground: 222 42% 7%;
+  --positive: 152 78% 58%;
+  --amber: 38 92% 62%;
+  --negative: 355 85% 68%;
+}
+
+.dark {
+  --background: 205 22% 11%;
+  --foreground: 42 33% 96%;
+  --card: 205 20% 15%;
+  --card-foreground: 42 33% 96%;
+  --muted: 205 18% 19%;
+  --muted-foreground: 210 12% 72%;
+  --border: 205 16% 24%;
+  --input: 205 16% 24%;
+  --primary: 205 44% 72%;
+  --primary-foreground: 205 22% 11%;
+  --accent: 205 52% 66%;
+  --accent-foreground: 205 22% 11%;
+  --positive: 154 45% 62%;
+  --amber: 40 74% 64%;
+  --negative: 358 66% 68%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  overscroll-behavior-y: none;
+  font-family: Inter, system-ui, sans-serif;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  background:
+    radial-gradient(circle at 18% 12%, hsl(var(--primary) / 0.24), transparent 18rem),
+    radial-gradient(circle at 82% 6%, hsl(var(--accent) / 0.2), transparent 16rem),
+    radial-gradient(circle at 65% 58%, hsl(var(--negative) / 0.08), transparent 18rem),
+    radial-gradient(circle at 20% 80%, hsl(var(--positive) / 0.1), transparent 16rem),
+    radial-gradient(circle at 28px 36px, hsl(var(--foreground) / 0.62) 0 1px, transparent 1.4px),
+    radial-gradient(circle at 92px 128px, hsl(var(--primary) / 0.58) 0 1px, transparent 1.3px),
+    radial-gradient(circle at 180px 74px, hsl(var(--foreground) / 0.32) 0 1px, transparent 1.2px),
+    radial-gradient(circle at 244px 190px, hsl(var(--accent) / 0.42) 0 1px, transparent 1.3px),
+    hsl(var(--background));
+  background-attachment: fixed;
+  background-size:
+    auto,
+    auto,
+    auto,
+    auto,
+    240px 240px,
+    260px 260px,
+    300px 300px,
+    340px 340px,
+    auto;
+}
+
+h1,
+h2,
+h3,
+.brand-type {
+  font-family: "Space Grotesk", Inter, system-ui, sans-serif;
+  letter-spacing: 0;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: hsl(var(--primary) / 0.18);
+}
+
+.glass-panel {
+  background:
+    linear-gradient(145deg, hsl(var(--card) / 0.96), hsl(var(--muted) / 0.72));
+  border: 1px solid hsl(var(--border) / 0.85);
+  box-shadow: 0 18px 56px hsl(222 48% 3% / 0.38);
+}
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
